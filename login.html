@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    
+    <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f2f2f2;
+                height: 100vh;
+                margin: 0;
+
+                display: flex;
+                flex-direction: column;
+            }
+
+            nav {
+                text-align: center;
+                padding: 15px;
+                background-color: white;
+            }
+
+            nav a {
+                text-decoration: none;
+                color: black;
+                margin: 0 8px;
+                font-weight: bold;
+            }
+
+            .container {
+                flex: 1;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .login-box {
+                background-color: white;
+                padding: 30px;
+                width: 100%;
+                max-width: 350px;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+                text-align: center;
+            }
+
+            .login-box h2 {
+                margin-bottom: 20px;
+            }
+
+            .login-box input {
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                border-radius: 5px;
+                border: 1px solid #ccc;
+            }
+
+            .login-box input[type="submit"] {
+                margin-top: 20px;
+                background-color: orange;
+                color: white;
+                border: none;
+                font-weight: bold;
+                cursor: pointer;
+            }
+
+            .login-box input[type="submit"]:hover {
+                background-color: darkorange;
+            }
+
+            .hint {
+                margin-top: 15px;
+                font-size: 0.9em;
+                color: gray;
+            }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <b>Login</b>
+        <hr>
+    </nav>
+
+    <!-- CENTERED LOGIN -->
+    <div class="container">
+        <div class="login-box">
+            <h2>Login</h2>
+
+            <form action="index.html" method="get">
+                <label>Username</label>
+                <input
+                    type="text"
+                    name="username"
+                    required
+                    pattern="admin"
+                    title="Username must be admin"
+                >
+
+                <br><br>
+
+                <label>Password</label>
+                <input
+                    type="password"
+                    name="password"
+                    required
+                    pattern="123456789"
+                    title="Password must be 123456789"
+                >
+
+                <input type="submit" value="Login">
+            </form>
+
+            <p class="hint">Hint: admin / 123456789</p>
+        </div>
+    </div>
+
+</body>
+</html>
